@@ -6,6 +6,51 @@
         "AltCentauri",
         "sentinel373"
       ]
+    },
+    "lounge": {
+      "mode": "Lounge",
+      "modes": {
+        "Lounge": {
+          "rows": []
+        },
+        "Performance": {
+          "rows": [
+            {
+              "control": "stage",
+              "state": "Stage"
+            },
+            {
+              "control": "lamps",
+              "state": "On"
+            }
+          ]
+        },
+        "New Year's Eve": {
+          "skipHours": [],
+          "rows": [
+            {
+              "at": "04:00",
+              "control": "stage",
+              "state": "Globe"
+            },
+            {
+              "at": "04:00",
+              "control": "lamps",
+              "state": "Off"
+            },
+            {
+              "at": "58:30",
+              "control": "stage",
+              "state": "Stage"
+            },
+            {
+              "at": "59:24",
+              "control": "lamps",
+              "state": "On"
+            }
+          ]
+        }
+      }
     }
   }
 }
