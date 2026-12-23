@@ -8,25 +8,17 @@
       ]
     },
     "lounge": {
-      "mode": "Lounge",
+      "mode": "Idle",
       "modes": {
-        "Lounge": {
-          "rows": []
-        },
-        "Performance": {
+        "Idle": {
           "rows": [
             {
               "control": "stage",
-              "state": "Stage"
-            },
-            {
-              "control": "lamps",
-              "state": "On"
+              "state": "Globe"
             }
           ]
         },
-        "New Year's Eve": {
-          "skipHours": [],
+        "NYE": {
           "rows": [
             {
               "at": "04:00",
@@ -34,8 +26,8 @@
               "state": "Globe"
             },
             {
-              "at": "04:00",
-              "control": "lamps",
+              "at": "57:00",
+              "control": "videoplayer",
               "state": "Off"
             },
             {
@@ -44,8 +36,8 @@
               "state": "Stage"
             },
             {
-              "at": "59:24",
-              "control": "lamps",
+              "at": "58:46",
+              "control": "fireworks",
               "state": "On"
             }
           ]
