@@ -21,6 +21,10 @@
         "NYE": {
           "rows": [
             {
+              "control": "cities",
+              "state": 1
+            },
+            {
               "at": "04:00",
               "control": "fireworks",
               "state": 0
