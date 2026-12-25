@@ -35,8 +35,13 @@
               "state": 0
             },
             {
-              "at": "05:00",
+              "at": "04:00",
               "control": "videoplayer",
+              "state": 0
+            },
+            {
+              "at": "04:00",
+              "control": "orrery",
               "state": 0
             },
             {
@@ -45,13 +50,18 @@
               "state": 1
             },
             {
-              "at": "57:00",
+              "at": "58:45",
               "control": "stage",
-              "state": 1
+              "state": 0
             },
             {
               "at": "58:46",
               "control": "fireworks",
+              "state": 1
+            },
+            {
+              "at": "59:40",
+              "control": "orrery",
               "state": 1
             }
           ]
